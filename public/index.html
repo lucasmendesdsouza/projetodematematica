@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Olimpíadas de Matemática</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<section id="auth">
+  <div class="auth-box card">
+    <div class="logo">∑ <b>Olimpíadas</b> de Matemática</div>
+    <p class="muted">Aprenda jogando, ganhe XP e suba no ranking.</p>
+    <div class="tabs"><button type="button" data-m="login" class="on">Entrar</button><button type="button" data-m="reg">Criar conta</button></div>
+    <form id="authForm" autocomplete="off">
+      <label>Nome de jogador<input id="fUser" maxlength="16" required></label>
+      <label>Senha<input id="fPass" type="password" minlength="4" required></label>
+      <div id="avPick" hidden><span class="muted">Escolha seu avatar</span><div id="avList"></div></div>
+      <p id="authErr" class="err" role="alert"></p>
+      <button class="btn" id="authBtn">Entrar</button>
+    </form>
+  </div>
+</section>
+
+<div id="app" hidden>
+  <header class="top">
+    <div class="logo">∑ <b>Olimpíadas</b></div>
+    <nav class="nav">
+      <button data-v="home">🏠<span>Início</span></button>
+      <button data-v="play">🎮<span>Jogar</span></button>
+      <button data-v="chal">🧩<span>Desafios</span></button>
+      <button data-v="rank">🏆<span>Ranking</span></button>
+      <button data-v="ach">🏅<span>Conquistas</span></button>
+    </nav>
+    <div class="chip"><span id="chipAv"></span><div><b id="chipName"></b><small id="chipLv"></small></div><button id="logout" class="ghost">Sair</button></div>
+  </header>
+  <main>
+    <section id="v-home"></section>
+    <section id="v-play" hidden>
+      <h2>Batalha de Criaturas</h2>
+      <p class="muted">Responda às questões que aparecem no diálogo: acertos executam o golpe e causam dano. Cada vitória rende XP (20 + 5 × rodada).</p>
+      <canvas id="c" width="480" height="320" tabindex="0"></canvas>
+      <small class="muted">Use as setas + Z/Enter ou toque para escolher golpes, responder e avançar os diálogos.</small>
+      <p id="gameInfo" class="pill">XP nesta sessão: 0</p>
+    </section>
+    <section id="v-rank" hidden></section>
+    <section id="v-chal" hidden></section>
+    <section id="v-ach" hidden></section>
+  </main>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<script src="js/storage.js"></script>
+<script src="js/game.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

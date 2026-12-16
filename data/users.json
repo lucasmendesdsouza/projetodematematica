@@ -1,0 +1,138 @@
+{
+ "ana lúcia": {
+  "name": "Ana Lúcia",
+  "avatar": "🦄",
+  "xp": 1480,
+  "stats": {
+   "battles": 0,
+   "games": 0,
+   "bestRound": 0,
+   "correct": 0,
+   "wrong": 0,
+   "streak": 0,
+   "perfect": 0,
+   "specialQuestions": 0
+  },
+  "ach": [],
+  "demo": true,
+  "title": "Novato"
+ },
+ "bruno": {
+  "name": "Bruno",
+  "avatar": "🐲",
+  "xp": 920,
+  "stats": {
+   "battles": 0,
+   "games": 0,
+   "bestRound": 0,
+   "correct": 0,
+   "wrong": 0,
+   "streak": 0,
+   "perfect": 0,
+   "specialQuestions": 0
+  },
+  "ach": [],
+  "demo": true,
+  "title": "Novato"
+ },
+ "carol": {
+  "name": "Carol",
+  "avatar": "🦉",
+  "xp": 610,
+  "stats": {
+   "battles": 0,
+   "games": 0,
+   "bestRound": 0,
+   "correct": 0,
+   "wrong": 0,
+   "streak": 0,
+   "perfect": 0,
+   "specialQuestions": 0
+  },
+  "ach": [],
+  "demo": true,
+  "title": "Novato"
+ },
+ "davi": {
+  "name": "Davi",
+  "avatar": "🐼",
+  "xp": 340,
+  "stats": {
+   "battles": 0,
+   "games": 0,
+   "bestRound": 0,
+   "correct": 0,
+   "wrong": 0,
+   "streak": 0,
+   "perfect": 0,
+   "specialQuestions": 0
+  },
+  "ach": [],
+  "demo": true,
+  "title": "Novato"
+ },
+ "eva": {
+  "name": "Eva",
+  "avatar": "🐸",
+  "xp": 150,
+  "stats": {
+   "battles": 0,
+   "games": 0,
+   "bestRound": 0,
+   "correct": 0,
+   "wrong": 0,
+   "streak": 0,
+   "perfect": 0,
+   "specialQuestions": 0
+  },
+  "ach": [],
+  "demo": true,
+  "title": "Novato"
+ },
+ "lucas": {
+  "name": "lucas",
+  "hash": "$2a$10$rQhxRGvmrtGajxm8MkRVQ.ugj4IB9pybT1ExztAJ6BGiwyYyIWeQe",
+  "avatar": "🦊",
+  "xp": 1191,
+  "stats": {
+   "battles": 11,
+   "games": 4,
+   "bestRound": 1,
+   "correct": 45,
+   "wrong": 85,
+   "streak": 4,
+   "perfect": 1,
+   "specialQuestions": 2
+  },
+  "ach": [
+   "hello",
+   "win1",
+   "c10",
+   "str5",
+   "perf",
+   "win5",
+   "lv5"
+  ],
+  "title": "Desbravador"
+ },
+ "qetjk": {
+  "name": "qetjk",
+  "hash": "$2a$10$XHI4qQC6B0TD8FufOK4I/Oq10x.2.u45wZ/8bapOH0ln9D4lNtxcS",
+  "avatar": "🐲",
+  "title": "Novato",
+  "xp": 0,
+  "stats": {
+   "battles": 0,
+   "games": 0,
+   "bestRound": 0,
+   "correct": 0,
+   "wrong": 0,
+   "streak": 0,
+   "perfect": 0,
+   "specialQuestions": 0
+  },
+  "ach": [
+   "hello"
+  ]
+ }
+}
